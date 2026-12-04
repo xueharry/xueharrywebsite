@@ -93,7 +93,7 @@ export default function PersonalSite() {
 
           {/* Footer */}
           <div className="text-center pt-8">
-            <p className="text-sm text-gray-500">© 2025 Harry Xue</p>
+            <p className="text-sm text-gray-500">© 2026 Harry Xue</p>
           </div>
         </div>
       </div>
