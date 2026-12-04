@@ -75,7 +75,7 @@ export default function PersonalSite() {
                     >
                       Heritage Chinese
                     </Link>
-                    : Learn to read Chinese through stories you actually care about, not dusty textbooks.
+                    : A Chinese learning app for people who grew up hearing Chinese at home.
                   </li>
                   <li>
                     <Link
